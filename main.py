@@ -14,7 +14,7 @@ TAG = (
 
 
 def main() -> None:
-    # Gate: exactly one gift tag, 1-120 characters, UTF-8, nothing else.
+    # Final gate: one lone tag, 1-120 characters, saved as UTF-8 text.
     assert TAG.strip(), "gift tag must not be only whitespace"
     assert 1 <= len(TAG) <= 120, f"tag length {len(TAG)} outside 1-120"
     os.makedirs("/output", exist_ok=True)
